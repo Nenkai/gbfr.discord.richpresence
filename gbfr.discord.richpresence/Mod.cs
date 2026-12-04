@@ -129,7 +129,13 @@ public class Mod : ModBase // <= Do not Remove.
             return;
         }
 
-        string signatureGroup = userDefinedParams.IsEndlessRagnarok() ? "granblue_fantasy_relink_er" : "granblue_fantasy_relink";
+        string signatureGroup;
+        if (userDefinedParams.ApplicationVersion >= Version.Parse("2.1.1"))
+            signatureGroup = "granblue_fantasy_relink_er_v2.1.1";
+        else if (userDefinedParams.IsEndlessRagnarok())
+            signatureGroup = "granblue_fantasy_relink_er";
+        else
+            signatureGroup = "granblue_fantasy_relink";
 
         _logger.WriteLine($"[{_modConfig.ModId}] Database loaded.", System.Drawing.Color.Green);
 

@@ -2,7 +2,7 @@
   "ModId": "gbfr.discord.richpresence",
   "ModName": "Discord Rich Presence Support",
   "ModAuthor": "Nenkai",
-  "ModVersion": "1.1.0",
+  "ModVersion": "1.1.1",
   "ModDescription": "Implements Discord Rich Presence for Relink, with support for displaying quest state, current character, location, lobby state.\nThis can be disabled/enabled in real-time by going into this mod's 'Configure' option.",
   "ModDll": "gbfr.discord.richpresence.dll",
   "ModIcon": "Preview.png",
@@ -52,5 +52,5 @@
   "SupportedAppId": [
     "granblue_fantasy_relink.exe"
   ],
-  "ProjectUrl": ""
+  "ProjectUrl": "https://github.com/Nenkai/gbfr.discord.richpresence"
 }
